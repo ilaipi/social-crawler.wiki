@@ -19,3 +19,11 @@
   shortcode: 'Bmltx_WlUYs', // https://www.instagram.com/p/Bmltx_WlUYs/?taken-by=kingljames  可以打开这个post
 }
 ```
+
+
+6，翻页  
+翻页的时候，通过`postman`模拟，发现至少需要两个请求头：
+```
+user-agent: '', // 和之前的请求保持同一个请求头
+x-instagram-gis: c6498a92539b7593a5a56a580ab27723 // 这个参数很难得到。是js动态生成的。根据queryId和after的值。
+```
